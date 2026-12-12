@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Una foto por interesado · Aviso para promotoras</title>
-<meta name="description" content="Aviso para promotoras de la muestra Instax del segundo piso: una sola foto, solo a quien mostró interés en comprar una cámara.">
+<title>20 fotos por promotora · Aviso</title>
+<meta name="description" content="Aviso para promotoras: 20 fotos por promotora para los dos días, 10 por día, una cada 24 minutos en las 4 horas.">
 <meta name="theme-color" content="#FAF6F1">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Una foto por interesado">
-<meta property="og:description" content="Aviso para promotoras: una sola foto, solo a quien ya mostró interés en comprar una cámara del segundo piso. Una cada 24 minutos.">
+<meta property="og:title" content="20 fotos por promotora">
+<meta property="og:description" content="Son 10 por día: una cada 24 minutos en las 4 horas. El embudo es uno solo.">
 <meta property="og:locale" content="es_AR">
 <style>
   :root{
@@ -19,7 +19,6 @@
     --line:#E8DFD6;
     --accent:#FF3D6E;
     --accent-2:#FF8A3D;
-    --accent-3:#7C5CFF;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{-webkit-text-size-adjust:100%}
@@ -39,11 +38,10 @@
     border:1px solid var(--line);background:#fff;
     padding:7px 12px;border-radius:999px;
   }
-  .kicker .dot{width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
 
   h1{
-    font-size:clamp(34px,9vw,58px);
-    line-height:.98;
+    font-size:clamp(36px,9.6vw,62px);
+    line-height:.96;
     letter-spacing:-.03em;
     font-weight:800;
     margin:16px 0 12px;
@@ -60,66 +58,13 @@
   }
   .lead strong{color:var(--ink);font-weight:650}
 
-  /* funnel */
-  .funnel{margin:26px 0 0}
-  .step{
-    position:relative;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:18px;
-    padding:14px 16px;
-    display:flex;gap:13px;align-items:flex-start;
-    margin:0 auto 10px;
-    box-shadow:0 1px 0 rgba(21,17,15,.04);
-  }
-  .step:nth-child(1){width:100%}
-  .step:nth-child(2){width:92%}
-  .step:nth-child(3){width:84%}
-  .step:nth-child(4){width:76%}
-  .step .n{
-    flex:0 0 auto;
-    width:30px;height:30px;border-radius:10px;
-    display:grid;place-items:center;
-    font-size:13px;font-weight:800;
-    color:#fff;
-    background:var(--ink);
-  }
-  .step:nth-child(1) .n{background:linear-gradient(135deg,#FF3D6E,#FF6A3D)}
-  .step:nth-child(2) .n{background:linear-gradient(135deg,#FF6A3D,#FFB020)}
-  .step:nth-child(3) .n{background:linear-gradient(135deg,#7C5CFF,#3D9BFF)}
-  .step:nth-child(4) .n{background:linear-gradient(135deg,#12B886,#0EA5A5)}
-  .step .t{font-size:16px;font-weight:750;letter-spacing:-.01em;display:flex;align-items:center;gap:7px}
-  .step .d{font-size:13.5px;color:var(--ink-soft);margin-top:3px}
-  .step svg{width:17px;height:17px;flex:0 0 auto;opacity:.9}
-
-  /* rule */
-  .rule{
-    margin:20px auto 0;
-    background:var(--ink);
-    color:#fff;
-    border-radius:20px;
-    padding:18px 18px 17px;
-    display:flex;gap:14px;align-items:flex-start;
-  }
-  .rule .badge{
-    flex:0 0 auto;width:36px;height:36px;border-radius:12px;
-    background:rgba(255,255,255,.1);display:grid;place-items:center;
-  }
-  .rule p{font-size:15.5px;line-height:1.35}
-  .rule p b{color:#fff}
-  .rule small{display:block;margin-top:7px;font-size:12.5px;color:rgba(255,255,255,.6);letter-spacing:.02em}
-
   /* the math */
   .math{
-    margin:22px auto 0;
+    margin:24px auto 0;
     background:var(--card);
     border:1px solid var(--line);
     border-radius:20px;
     padding:18px;
-  }
-  .math h2{
-    font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--ink-soft);font-weight:700;margin-bottom:14px;
   }
   .rows{display:grid;gap:0}
   .row{
@@ -138,7 +83,6 @@
   .total span{font-size:13.5px;color:var(--ink-soft);font-weight:600}
   .total strong{font-size:clamp(20px,5.4vw,26px);letter-spacing:-.02em}
 
-  /* timeline */
   .bar{margin-top:16px}
   .bar .slots{display:flex;gap:6px}
   .bar .slot{
@@ -151,6 +95,53 @@
   .bar .slot:first-child,.bar .slot:last-child{background:#fff}
   .bar .axis{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);margin-top:6px;letter-spacing:.02em}
 
+  /* funnel */
+  .funnel-h{
+    margin:28px 0 12px;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);font-weight:700;
+  }
+  .funnel{margin:0}
+  .step{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:15px 16px;
+    display:flex;gap:13px;align-items:flex-start;
+    margin:0 auto 10px;
+    box-shadow:0 1px 0 rgba(21,17,15,.04);
+  }
+  .step:nth-child(1){width:100%}
+  .step:nth-child(2){width:92%}
+  .step:nth-child(3){width:84%}
+  .step .n{
+    flex:0 0 auto;
+    width:30px;height:30px;border-radius:10px;
+    display:grid;place-items:center;
+    font-size:13px;font-weight:800;color:#fff;
+  }
+  .step:nth-child(1) .n{background:linear-gradient(135deg,#FF3D6E,#FF6A3D)}
+  .step:nth-child(2) .n{background:linear-gradient(135deg,#FF6A3D,#FFB020)}
+  .step:nth-child(3) .n{background:linear-gradient(135deg,#7C5CFF,#3D9BFF)}
+  .step p{font-size:16px;font-weight:650;letter-spacing:-.01em;line-height:1.3}
+  .step p em{font-style:normal;background:linear-gradient(transparent 62%,rgba(255,138,61,.35) 62%)}
+
+  /* closing */
+  .rule{
+    margin:18px auto 0;
+    background:var(--ink);
+    color:#fff;
+    border-radius:20px;
+    padding:20px 18px;
+    display:flex;gap:14px;align-items:flex-start;
+  }
+  .rule .badge{
+    flex:0 0 auto;width:36px;height:36px;border-radius:12px;
+    background:rgba(255,255,255,.1);display:grid;place-items:center;
+  }
+  .rule p{font-size:16px;line-height:1.35}
+  .rule p b{color:#fff}
+
   footer{
     margin:26px auto 0;
     display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
@@ -162,11 +153,9 @@
 
   @media (min-width:700px){
     body{padding:44px 24px 60px}
-    .step{padding:16px 18px}
-    .step .t{font-size:17px}
-    .step .d{font-size:14px}
-    .rule p{font-size:17px}
-    .funnel{display:block}
+    .step{padding:17px 19px}
+    .step p{font-size:17.5px}
+    .rule p{font-size:18px}
   }
   @media print{
     body{background:#fff}
@@ -176,59 +165,17 @@
 </head>
 <body>
 <main class="wrap">
-  <div class="kicker"><span class="dot"></span>Muestra Instax · segundo piso</div>
+  <div class="kicker"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>Importante · presupuesto de fotos</div>
 
-  <h1>Una foto<br>por <em>interesado</em></h1>
+  <h1>20 fotos<br>por <em>promotora</em></h1>
 
-  <p class="lead">Aviso para promotoras. <strong>La foto se ofrece una sola vez</strong> y solo a la persona que ya mostró interés en comprar una de las cámaras que estamos exhibiendo en el segundo piso.</p>
+  <p class="lead">Tenemos <strong>20 fotos por promotora</strong> para los dos días. Son <strong>10 por día</strong>: una cada 24 minutos en las 4 horas.</p>
 
-  <section class="funnel" aria-label="Embudo">
-    <div class="step">
-      <div class="n">1</div>
-      <div>
-        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>Le interesa</div>
-        <div class="d">Se acerca, pregunta, mira las cámaras.</div>
-      </div>
-    </div>
-    <div class="step">
-      <div class="n">2</div>
-      <div>
-        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.5 13h-15L6 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>La atendés por interés de compra</div>
-        <div class="d">Quiere comprar una de las cámaras del segundo piso.</div>
-      </div>
-    </div>
-    <div class="step">
-      <div class="n">3</div>
-      <div>
-        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>Una sola foto</div>
-        <div class="d">Se ofrece ahí, una por persona. No dos, no “una más para el grupo”.</div>
-      </div>
-    </div>
-    <div class="step">
-      <div class="n">4</div>
-      <div>
-        <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Una cada 24 minutos</div>
-        <div class="d">El ritmo del turno: 10 fotos en 4 horas.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="rule">
-    <div class="badge">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/><path d="M4 4l16 16"/></svg>
-    </div>
-    <div>
-      <p><b>La foto no se regala a quien pasa.</b> Se ofrece a quien ya mostró interés y fue atendido por el interés de comprar una cámara.</p>
-      <small>Sin interés de compra, no hay foto.</small>
-    </div>
-  </section>
-
-  <section class="math">
-    <h2>La cuenta del turno</h2>
+  <section class="math" aria-label="La cuenta">
     <div class="rows">
       <div class="row"><span>Fotos por promotora, dos días</span><b>20</b></div>
       <div class="row"><span>Por día</span><b>10 fotos</b></div>
-      <div class="row"><span>Turno de cada día</span><b>4 horas · 240 min</b></div>
+      <div class="row"><span>Cada día</span><b>4 horas · 240 min</b></div>
     </div>
     <div class="total">
       <span>240 minutos ÷ 10 fotos</span>
@@ -243,9 +190,34 @@
     </div>
   </section>
 
+  <p class="funnel-h">El embudo es uno solo</p>
+  <section class="funnel" aria-label="Embudo">
+    <div class="step">
+      <div class="n">1</div>
+      <p>La persona <em>se interesa</em>.</p>
+    </div>
+    <div class="step">
+      <div class="n">2</div>
+      <p>La atendemos por el interés de comprar una de las cámaras del segundo piso.</p>
+    </div>
+    <div class="step">
+      <div class="n">3</div>
+      <p>Recién ahí, <em>una sola foto</em>.</p>
+    </div>
+  </section>
+
+  <section class="rule">
+    <div class="badge">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>
+    </div>
+    <div>
+      <p><b>La foto no se regala a quien pasa y mira:</b> es el cierre de la atención, no la apertura.</p>
+    </div>
+  </section>
+
   <footer>
     <div class="brand">Distri<i>color</i> · instax</div>
-    <div>Ante la duda, preguntá antes de ofrecer otra foto.</div>
+    <div>Muestra Instax · segundo piso</div>
   </footer>
 </main>
 </body>
