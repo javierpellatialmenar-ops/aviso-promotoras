@@ -129,6 +129,30 @@
   .step p{font-size:16px;font-weight:650;letter-spacing:-.01em;line-height:1.3}
   .step p em{font-style:normal;background:linear-gradient(transparent 62%,rgba(255,138,61,.35) 62%)}
 
+  /* promo */
+  .promo{
+    margin:22px 0 0;
+    background:linear-gradient(165deg,#fff 0%,#FFF6F0 100%);
+    border:1px solid rgba(255,61,110,.20);
+    border-radius:20px;
+    padding:14px 16px 8px;
+  }
+  .promo .tag{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:6px;
+  }
+  .promo .item{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--line)}
+  .promo .item:first-of-type{border-top:0}
+  .promo .ic{
+    flex:0 0 auto;width:31px;height:31px;border-radius:10px;
+    display:grid;place-items:center;background:#fff;
+    border:1px solid var(--line);color:var(--accent);
+  }
+  .promo p{font-size:15px;line-height:1.32}
+  .promo p b{font-weight:800}
+  .promo p em{font-style:normal;background:linear-gradient(transparent 62%,rgba(255,138,61,.40) 62%)}
+
   /* closing */
   .rule{
     margin:18px auto 0;
@@ -220,6 +244,31 @@
     <div class="step">
       <div class="n">3</div>
       <p>Recién ahí, <em>una sola foto</em>.</p>
+    </div>
+  </section>
+
+  <section class="promo" aria-label="Promo exclusiva">
+    <div class="tag">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7ZM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7Z"/></svg>
+      Promo exclusiva
+    </div>
+    <div class="item">
+      <div class="ic">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 9l2.5-5h13L21 9"/></svg>
+      </div>
+      <p>Se le entrega el volante con la promo exclusiva: <b>rollo de 10 fotos gratis</b> más las promos bancarias.</p>
+    </div>
+    <div class="item">
+      <div class="ic">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg>
+      </div>
+      <p>Sumando las dos cosas queda en el <em>precio más bajo de la Argentina</em>, y más barato que comprarlo afuera puerta a puerta.</p>
+    </div>
+    <div class="item">
+      <div class="ic">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M2 3h3l2.6 12h11L21 7H6"/></svg>
+      </div>
+      <p>Que la aproveche hoy, <b>llevándolo físicamente o por la página</b>.</p>
     </div>
   </section>
 
