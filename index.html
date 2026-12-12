@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>20 fotos por promotora · Aviso</title>
-<meta name="description" content="Aviso para promotoras: 20 fotos por promotora para los dos días, 10 por día, una cada 24 minutos en las 4 horas.">
+<title>20 fotos por promotora por turno · Aviso</title>
+<meta name="description" content="Aviso para promotoras: 20 fotos por promotora por turno de 4 horas, una cada 12 minutos.">
 <meta name="theme-color" content="#FAF6F1">
 <meta property="og:type" content="website">
-<meta property="og:title" content="20 fotos por promotora">
-<meta property="og:description" content="Son 10 por día: una cada 24 minutos en las 4 horas. El embudo es uno solo.">
+<meta property="og:title" content="20 fotos por promotora por turno">
+<meta property="og:description" content="Turno de 4 horas: una foto cada 12 minutos. El embudo es uno solo.">
 <meta property="og:locale" content="es_AR">
 <style>
   :root{
@@ -86,13 +86,14 @@
   .bar{margin-top:16px}
   .bar .slots{display:flex;gap:6px}
   .bar .slot{
-    flex:1;height:34px;border-radius:9px;
+    flex:1;height:30px;border-radius:6px;
     background:repeating-linear-gradient(135deg,#fff,#fff 6px,#F3ECE4 6px,#F3ECE4 12px);
     border:1px solid var(--line);
     display:grid;place-items:center;
     font-size:10.5px;font-weight:700;color:var(--ink-soft);
   }
   .bar .slot:first-child,.bar .slot:last-child{background:#fff}
+  .bar .slots{gap:4px}
   .bar .axis{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);margin-top:6px;letter-spacing:.02em}
 
   /* funnel */
@@ -169,24 +170,42 @@
 
   <h1>20 fotos<br>por <em>promotora</em></h1>
 
-  <p class="lead">Tenemos <strong>20 fotos por promotora</strong> para los dos días. Son <strong>10 por día</strong>: una cada 24 minutos en las 4 horas.</p>
+  <p class="lead">Tenemos <strong>20 fotos por promotora</strong> por turno de 4 horas: <strong>una cada 12 minutos</strong>.</p>
 
   <section class="math" aria-label="La cuenta">
     <div class="rows">
-      <div class="row"><span>Fotos por promotora, dos días</span><b>20</b></div>
-      <div class="row"><span>Por día</span><b>10 fotos</b></div>
-      <div class="row"><span>Cada día</span><b>4 horas · 240 min</b></div>
+      <div class="row"><span>Fotos por promotora</span><b>20</b></div>
+      <div class="row"><span>Turno</span><b>4 horas</b></div>
+      <div class="row"><span>Minutos del turno</span><b>240</b></div>
     </div>
     <div class="total">
-      <span>240 minutos ÷ 10 fotos</span>
-      <strong>1 foto cada 24 min</strong>
+      <span>240 minutos ÷ 20 fotos</span>
+      <strong>1 foto cada 12 min</strong>
     </div>
     <div class="bar" aria-hidden="true">
       <div class="slots">
-        <div class="slot">1</div><div class="slot">2</div><div class="slot">3</div><div class="slot">4</div><div class="slot">5</div>
-        <div class="slot">6</div><div class="slot">7</div><div class="slot">8</div><div class="slot">9</div><div class="slot">10</div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
+        <div class="slot"></div>
       </div>
-      <div class="axis"><span>Arranque del turno</span><span>4 horas</span></div>
+      <div class="axis"><span>Arranque · 20 fotos</span><span>4 horas · cada 12 min</span></div>
     </div>
   </section>
 
