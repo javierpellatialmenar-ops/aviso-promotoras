@@ -129,25 +129,31 @@
   .step p{font-size:16px;font-weight:650;letter-spacing:-.01em;line-height:1.3}
   .step p em{font-style:normal;background:linear-gradient(transparent 62%,rgba(255,138,61,.35) 62%)}
 
-  /* instagram step */
+  /* a cambio de la foto */
   .ig{
     margin:22px 0 0;
     background:var(--card);
     border:1px solid var(--line);
     border-radius:20px;
-    padding:16px;
-    display:flex;gap:13px;align-items:flex-start;
+    padding:16px 16px 12px;
   }
-  .ig .ic{
-    flex:0 0 auto;width:38px;height:38px;border-radius:12px;
-    display:grid;place-items:center;
-    background:linear-gradient(135deg,#FEDA75,#D62976 55%,#4F5BD5);
-    color:#fff;
+  .ighead{margin-bottom:10px}
+  .ighead .ttl{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--ink-soft)}
+  .ighead .sub{font-size:18px;font-weight:800;letter-spacing:-.01em;margin-top:3px}
+  .ig .item{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--line)}
+  .ig .item .n{
+    flex:0 0 auto;width:26px;height:26px;border-radius:9px;
+    display:grid;place-items:center;font-size:12.5px;font-weight:800;color:#fff;
+    background:var(--ink);
   }
-  .ig .t{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--ink-soft);margin-bottom:4px}
-  .ig p{font-size:15px;line-height:1.34}
-  .ig p b{font-weight:800}
-  .ig .note{margin-top:8px;font-size:12.5px;color:var(--ink-soft)}
+  .ig .item .ic{
+    flex:0 0 auto;width:26px;height:26px;border-radius:9px;
+    display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  }
+  .ig .item .ic.igic{background:linear-gradient(135deg,#FEDA75,#D62976 55%,#4F5BD5);color:#fff;border:0}
+  .ig .item p{font-size:15px;line-height:1.34}
+  .ig .item p b{font-weight:800}
+  .ig .note{margin-top:4px;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-soft)}
 
   /* promo */
   .promo{
@@ -267,15 +273,26 @@
     </div>
   </section>
 
-  <section class="ig" aria-label="Después de la foto">
-    <div class="ic">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+  <section class="ig" aria-label="A cambio de la foto">
+    <div class="ighead">
+      <div class="ttl">A cambio de la foto</div>
+      <div class="sub">Le pedimos dos cosas</div>
     </div>
-    <div>
-      <div class="t">Después de la foto</div>
-      <p>Le pedimos que la suba a su Instagram: <b>la foto de la foto</b>, arrobando a <b>@elateneograndsplendid</b> y agradeciendo el regalo.</p>
-      <div class="note">Por ahora solo esa cuenta: nada de Fujifilm hasta que tengamos el dato oficial.</div>
+    <div class="item">
+      <div class="n">1</div>
+      <div class="ic igic">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </div>
+      <p>Que la suba a su Instagram: <b>la foto de la foto</b>, arrobando y agradeciendo a <b>@elateneograndsplendid</b>. Si quiere, suma también a <b>@yenny_elateneo</b>, pero el Grand Splendid no puede faltar.</p>
     </div>
+    <div class="item">
+      <div class="n">2</div>
+      <div class="ic">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6.5" width="13" height="11" rx="2.5"/><path d="M15.5 11l6-3v8l-6-3z"/></svg>
+      </div>
+      <p>Se le pide que <b>firme la autorización</b> para filmarla en el momento en que le damos la foto. Ese video es el comprobante de que la foto se regaló.</p>
+    </div>
+    <div class="note">Por ahora solo esas cuentas: nada de Fujifilm hasta que tengamos el dato oficial.</div>
   </section>
 
   <section class="promo" aria-label="Promo exclusiva">
