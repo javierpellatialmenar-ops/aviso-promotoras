@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>20 fotos por promotora por turno · Aviso</title>
-<meta name="description" content="Aviso para promotoras: 20 fotos por promotora por turno de 4 horas, una cada 12 minutos.">
+<title>20 fotos por promotora · Aviso</title>
+<meta name="description" content="Aviso para promotoras: 20 fotos por promotora por turno de 4 horas. El máximo es una foto cada 15 minutos.">
 <meta name="theme-color" content="#FAF6F1">
 <meta property="og:type" content="website">
-<meta property="og:title" content="20 fotos por promotora por turno">
-<meta property="og:description" content="Turno de 4 horas: una foto cada 12 minutos. El embudo es uno solo.">
+<meta property="og:title" content="20 fotos por promotora por turno de 4 horas">
+<meta property="og:description" content="El máximo es una foto cada 15 minutos. El embudo es uno solo.">
 <meta property="og:locale" content="es_AR">
 <style>
   :root{
@@ -38,13 +38,14 @@
     border:1px solid var(--line);background:#fff;
     padding:7px 12px;border-radius:999px;
   }
+  .kicker svg{color:var(--accent)}
 
   h1{
     font-size:clamp(36px,9.6vw,62px);
     line-height:.96;
     letter-spacing:-.03em;
     font-weight:800;
-    margin:16px 0 12px;
+    margin:16px 0 10px;
   }
   h1 em{
     font-style:normal;
@@ -52,57 +53,58 @@
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
   .lead{
-    font-size:clamp(15px,4.2vw,18px);
-    color:var(--ink-soft);
+    font-size:clamp(16px,4.6vw,20px);
+    color:var(--ink);
+    font-weight:650;
     max-width:34em;
   }
-  .lead strong{color:var(--ink);font-weight:650}
 
-  /* the math */
-  .math{
-    margin:24px auto 0;
-    background:var(--card);
-    border:1px solid var(--line);
+  /* hero stat */
+  .hero{
+    margin:20px 0 0;
     border-radius:20px;
     padding:18px;
+    background:linear-gradient(100deg,rgba(255,61,110,.10),rgba(255,138,61,.14));
+    border:1px solid rgba(255,61,110,.24);
+    display:flex;gap:14px;align-items:center;
   }
-  .rows{display:grid;gap:0}
-  .row{
-    display:flex;justify-content:space-between;align-items:baseline;gap:14px;
-    padding:9px 0;border-bottom:1px dashed var(--line);
-    font-size:14.5px;color:var(--ink-soft);
+  .hero .ic{
+    flex:0 0 auto;width:44px;height:44px;border-radius:14px;
+    background:#fff;display:grid;place-items:center;
+    box-shadow:0 1px 2px rgba(21,17,15,.08);
+    color:var(--accent);
   }
-  .row:last-child{border-bottom:0}
-  .row b{color:var(--ink);font-weight:750;font-size:16px;white-space:nowrap}
-  .total{
-    margin-top:12px;border-radius:14px;padding:14px 16px;
-    background:linear-gradient(100deg,rgba(255,61,110,.10),rgba(255,138,61,.12));
-    border:1px solid rgba(255,61,110,.22);
-    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  }
-  .total span{font-size:13.5px;color:var(--ink-soft);font-weight:600}
-  .total strong{font-size:clamp(20px,5.4vw,26px);letter-spacing:-.02em}
+  .hero .lbl{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--ink-soft)}
+  .hero .big{font-size:clamp(23px,6.2vw,30px);font-weight:800;letter-spacing:-.025em;margin-top:3px;line-height:1.08}
+  .hero .big u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(255,138,61,.45) 62%)}
 
-  .bar{margin-top:16px}
-  .bar .slots{display:flex;gap:6px}
-  .bar .slot{
+  /* film strip */
+  .strip{
+    margin:22px 0 0;
+    background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:16px 16px 12px;
+  }
+  .strip .head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .strip .head .t{font-size:15px;font-weight:750;display:flex;align-items:center;gap:8px}
+  .strip .head .t svg{color:var(--ink-soft)}
+  .strip .head .c{font-size:12px;color:var(--ink-soft);font-weight:600}
+  .slots{display:flex;gap:4px}
+  .slot{
     flex:1;height:30px;border-radius:6px;
     background:repeating-linear-gradient(135deg,#fff,#fff 6px,#F3ECE4 6px,#F3ECE4 12px);
     border:1px solid var(--line);
-    display:grid;place-items:center;
-    font-size:10.5px;font-weight:700;color:var(--ink-soft);
   }
-  .bar .slot:first-child,.bar .slot:last-child{background:#fff}
-  .bar .slots{gap:4px}
-  .bar .axis{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);margin-top:6px;letter-spacing:.02em}
+  .slot:first-child,.slot:last-child{background:#fff}
+  .axis{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-soft);margin-top:8px;letter-spacing:.02em}
 
   /* funnel */
   .funnel-h{
     margin:28px 0 12px;
-    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--ink-soft);font-weight:700;
+    font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--ink-soft);font-weight:750;
+    display:flex;align-items:center;gap:8px;
   }
-  .funnel{margin:0}
+  .funnel-h svg{color:var(--accent)}
   .step{
     background:var(--card);
     border:1px solid var(--line);
@@ -160,56 +162,52 @@
   }
   @media print{
     body{background:#fff}
-    .step,.math{box-shadow:none}
+    .step,.strip{box-shadow:none}
   }
 </style>
 </head>
 <body>
 <main class="wrap">
-  <div class="kicker"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>Importante · presupuesto de fotos</div>
+  <div class="kicker">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>
+    Importante · presupuesto de fotos
+  </div>
 
   <h1>20 fotos<br>por <em>promotora</em></h1>
 
-  <p class="lead">Tenemos <strong>20 fotos por promotora</strong> por turno de 4 horas: <strong>una cada 12 minutos</strong>.</p>
+  <p class="lead">Por turno de 4 horas.</p>
 
-  <section class="math" aria-label="La cuenta">
-    <div class="rows">
-      <div class="row"><span>Fotos por promotora</span><b>20</b></div>
-      <div class="row"><span>Turno</span><b>4 horas</b></div>
-      <div class="row"><span>Minutos del turno</span><b>240</b></div>
+  <section class="hero" aria-label="La regla">
+    <div class="ic">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
     </div>
-    <div class="total">
-      <span>240 minutos ÷ 20 fotos</span>
-      <strong>1 foto cada 12 min</strong>
-    </div>
-    <div class="bar" aria-hidden="true">
-      <div class="slots">
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-        <div class="slot"></div>
-      </div>
-      <div class="axis"><span>Arranque · 20 fotos</span><span>4 horas · cada 12 min</span></div>
+    <div>
+      <div class="lbl">El máximo es</div>
+      <div class="big">una foto<br><u>cada 15 minutos</u></div>
     </div>
   </section>
 
-  <p class="funnel-h">El embudo es uno solo</p>
+  <section class="strip" aria-label="20 fotos en el turno">
+    <div class="head">
+      <div class="t">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>
+        20 fotos en el turno
+      </div>
+      <div class="c">4 horas</div>
+    </div>
+    <div class="slots">
+      <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+      <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+      <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+      <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+    </div>
+    <div class="axis"><span>Arranque del turno</span><span>Fin del turno</span></div>
+  </section>
+
+  <p class="funnel-h">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></svg>
+    El embudo es uno solo
+  </p>
   <section class="funnel" aria-label="Embudo">
     <div class="step">
       <div class="n">1</div>
@@ -227,7 +225,7 @@
 
   <section class="rule">
     <div class="badge">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.4"/></svg>
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>
     </div>
     <div>
       <p><b>La foto no se regala a quien pasa y mira:</b> es el cierre de la atención, no la apertura.</p>
